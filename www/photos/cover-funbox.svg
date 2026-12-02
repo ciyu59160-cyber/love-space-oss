@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#434b7a"/><stop offset="100%" stop-color="#b47ea8"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <circle cx="660" cy="110" r="140" fill="rgba(255,255,255,0.18)"/>
+  <circle cx="150" cy="360" r="180" fill="rgba(255,255,255,0.12)"/>
+  <text x="400" y="235" text-anchor="middle" font-size="68" fill="rgba(255,255,255,0.85)" font-family="sans-serif">✨</text>
+  <text x="400" y="290" text-anchor="middle" font-size="22" fill="rgba(255,255,255,0.72)" font-family="sans-serif">Starry Night</text>
+</svg>

@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="sakura">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#FBF8F3" />
+  <title>LoveSpace · 只属于我们的小手账</title>
+  <link rel="stylesheet" href="fonts/600.css" />
+  <link rel="stylesheet" href="fonts/700.css" />
+  <link rel="stylesheet" href="styles.css?v=50" />
+</head>
+<body>
+  <!-- ================= SVG 图标库 ================= -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H15v-5.5h-6v5.5H5.5A1.5 1.5 0 0 1 4 19z"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4.5 6.5A2.5 2.5 0 0 1 7 4h10a2.5 2.5 0 0 1 2.5 2.5v7A2.5 2.5 0 0 1 17 16h-5.2l-4.3 3.2V16H7a2.5 2.5 0 0 1-2.5-2.5z"/><path d="M8.5 9.5h7M8.5 12.5h4.5"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4.5h9.5A3.5 3.5 0 0 1 18 8v11.5H8.5A3.5 3.5 0 0 1 5 16z"/><path d="M5 16a3.5 3.5 0 0 1 3.5-3.5H18"/><path d="M9 8h5"/></symbol>
+      <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="3"/><path d="M8 3.5v4M16 3.5v4M4 10h16"/><path d="M12 13.2c.9-1 2.6-.6 2.6.8 0 1.3-1.6 2.3-2.6 3-1-.7-2.6-1.7-2.6-3 0-1.4 1.7-1.8 2.6-.8z"/></symbol>
+      <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="m20.5 15.5-4.5-4-7.5 7.5"/></symbol>
+      <symbol id="i-us" viewBox="0 0 24 24"><path d="M12 19.5s-7-4.2-7-9.4A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.1c0 5.2-7 9.4-7 9.4z"/></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6.5 16.5V11a5.5 5.5 0 0 1 11 0v5.5l1.5 1.5H5z"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0"/></symbol>
+      <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 0 0 16c1.2 0 1.8-.8 1.8-1.7 0-1.3-1-1.5-1-2.5 0-.9.7-1.6 1.6-1.6H17a3 3 0 0 0 3-3C20 7.3 16.4 4 12 4z"/><circle cx="8" cy="11" r="1"/><circle cx="11" cy="7.8" r="1"/><circle cx="15" cy="8.2" r="1"/></symbol>
+      <symbol id="i-pen" viewBox="0 0 24 24"><path d="M5 19l1-4L15.5 5.5a2.1 2.1 0 0 1 3 3L9 18z"/><path d="M13.5 7.5l3 3"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.5v13M5.5 12h13"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 6 8.5 12l6 6"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.5c.6 4.2 2.3 5.9 6.5 6.5-4.2.6-5.9 2.3-6.5 6.5-.6-4.2-2.3-5.9-6.5-6.5 4.2-.6 5.9-2.3 6.5-6.5z"/><path d="M18.5 15.5c.25 1.6.9 2.25 2.5 2.5-1.6.25-2.25.9-2.5 2.5-.25-1.6-.9-2.25-2.5-2.5 1.6-.25 2.25-.9 2.5-2.5z"/></symbol>
+      <symbol id="i-gift" viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M3.5 9h17M12 9v11"/><path d="M12 9c-1.5-3.5-5-4-5-1.7C7 9 12 9 12 9zM12 9c1.5-3.5 5-4 5-1.7C17 9 12 9 12 9z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5.5 12.5l4 4 9-9"/></symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V5M7.5 9.5 12 5l4.5 4.5"/><path d="M5 15.5V18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2.5"/></symbol>
+      <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M4 11.5h16a8 8 0 0 1-16 0z"/><path d="M9 8c0-1.5 1-1.5 1-3M13 8c0-1.5 1-1.5 1-3"/></symbol>
+      <symbol id="i-capsule" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="2.5"/><path d="M4 9.5l8 5 8-5"/></symbol>
+      <symbol id="i-question" viewBox="0 0 24 24"><path d="M5 5.5h14a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 19 17.5h-8l-4.5 3v-3H5A1.5 1.5 0 0 1 3.5 16V7A1.5 1.5 0 0 1 5 5.5z"/><path d="M10 9.6a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6.9v.3M12 14.6v.1"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="M20.5 4.5 10 14"/><path d="m20.5 4.5-6.5 16-4-6.5-6.5-4z"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M9.5 7V5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v2M7.5 7l.8 11.5a1.5 1.5 0 0 0 1.5 1.5h4.4a1.5 1.5 0 0 0 1.5-1.5L16.5 7"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5.5 19.5a6.5 6.5 0 0 1 13 0"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></symbol>
+      <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.08a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4.5 7h15M4.5 12h15M4.5 17h15"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="stage">
+    <div class="stage-glow glow-a"></div>
+    <div class="stage-glow glow-b"></div>
+
+    <!-- ================= 桌面端控制台（手机与 APK 内自动隐藏） ================= -->
+    <aside class="preview-panel">
+      <p class="panel-kicker">LOVESPACE · V5.0 旗舰全能版</p>
+      <h1 class="panel-title">Love<span>Space</span></h1>
+      <p class="panel-sub">双人实时云同步 · 我们的树洞 · DeepSeek 恋爱管家<br />2025.01.01 起，一起写下的每一页</p>
+
+      <div class="panel-group">
+        <div class="panel-label">主题皮肤（4 套氛围）</div>
+        <div class="segmented" id="themeSwitcher">
+          <button class="seg active" data-theme-target="sakura"><i class="swatch sw-sakura"></i>樱花古风</button>
+          <button class="seg" data-theme-target="academy"><i class="swatch sw-academy"></i>学院心动</button>
+          <button class="seg" data-theme-target="sunset"><i class="swatch" style="background:linear-gradient(135deg,#e07a5f,#d48c46)"></i>海边日落</button>
+          <button class="seg" data-theme-target="starlight"><i class="swatch" style="background:linear-gradient(135deg,#22263f,#eb8fa8)"></i>星夜梦境</button>
+        </div>
+      </div>
+
+      <div class="panel-group">
+        <div class="panel-label">快捷操作</div>
+        <button class="panel-btn" id="btnReplaySplash"><svg class="ic"><use href="#i-spark"/></svg>重播开屏动画</button>
+        <button class="panel-btn" id="btnPreviewNotify"><svg class="ic"><use href="#i-bell"/></svg>触发真 AI 状态栏推送</button>
+        <button class="panel-btn" id="btnPreviewLogin"><svg class="ic"><use href="#i-lock"/></svg>切换身份 / 查看登录门</button>
+      </div>
+
+      <p class="panel-note">默认暗号：<b>123456</b><br /><span id="panelConnText">正在连接专属云空间…</span></p>
+    </aside>
+
+    <!-- ================= 手机主体 ================= -->
+    <main class="phone" id="phone">
+      <div class="paper-grain" aria-hidden="true"></div>
+
+      <!-- 模拟状态栏（仅桌面浏览器显示，真机 APK 自动隐藏） -->
+      <header class="mock-statusbar" aria-hidden="true">
+        <span id="statusTime">00:00</span>
+        <span class="sb-right"><i class="sb-online-dot" id="sbConnDot"></i><i class="sb-signal"></i>5G<i class="sb-battery"><i></i></i></span>
+      </header>
+
+      <!-- 顶部应用内/模拟通知横幅 -->
+      <div class="notify" id="notify" role="status" aria-live="polite">
+        <div class="notify-app">
+          <span class="notify-logo">♡</span>
+          <span>LoveSpace</span><span class="dot-sep">·</span><span>刚刚</span>
+        </div>
+        <div class="notify-title" id="notifyTitle"></div>
+        <div class="notify-msg" id="notifyMsg"></div>
+      </div>
+
+      <div class="fx-layer" id="fxLayer" aria-hidden="true"></div>
+      <div class="season-fx" id="seasonFx" aria-hidden="true"></div>
+
+      <!-- ================= 开屏动画 ================= -->
+      <section class="splash" id="splash" aria-label="LoveSpace 开屏动画">
+        <div class="splash-glow sg-1"></div>
+        <div class="splash-glow sg-2"></div>
+        <div class="splash-petals" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="splash-inner">
+          <p class="splash-since">SINCE 2025 · 01 · 01</p>
+          <p class="splash-quote">
+            You are my <em>Unconditional Love</em>
+            <span class="splash-dash">— LoveSpace</span>
+          </p>
+          <div class="splash-rule"></div>
+
+          <div class="splash-art-wrap">
+            <svg class="splash-ring" viewBox="0 0 180 180" aria-hidden="true">
+              <circle class="ring-track" cx="90" cy="90" r="76" />
+              <circle class="ring-draw" cx="90" cy="90" r="76" />
+              <path class="ring-leaf" d="M138 38c6-3 12-1 14 4-5 4-11 4-14-4z" />
+              <path class="ring-leaf leaf-2" d="M36 138c-6 3-11 0-12-5 5-3 10-2 12 5z" />
+            </svg>
+            <div class="splash-main-glyph">♡</div>
+            <span class="splash-seal" aria-hidden="true">01<br />01</span>
+          </div>
+
+          <p class="splash-brand">Love<span>Space</span></p>
+        </div>
+        <span class="splash-skip">轻触跳过</span>
+      </section>
+
+      <!-- ================= 私密登录门 ================= -->
+      <section class="gate" id="gate">
+        <div class="gate-photo" id="gatePhoto"></div>
+        <div class="gate-veil"></div>
+        <div class="gate-inner">
+          <div class="gate-brand">
+            <p class="gate-since" id="gateSinceTap">SINCE 2025 · 01 · 01</p>
+            <h2 class="gate-name">Love<span>Space</span></h2>
+            <p class="gate-line">Our Private Space · Built for Two</p>
+          </div>
+
+          <div class="gate-card" id="gateCard">
+            <div class="gate-who" id="gateWho">
+              <button class="who active" data-login-role="me">
+                <span class="who-ring" id="gateAvMe"><span class="mono-av"><svg class="ic"><use href="#i-us"/></svg></span></span>
+                <span class="who-name" id="gateNameMe">我</span>
+              </button>
+              <span class="who-heart"><svg class="ic"><use href="#i-us"/></svg></span>
+              <button class="who" data-login-role="partner">
+                <span class="who-ring" id="gateAvPartner"><img src="photos/avatar-partner.svg" alt="" /></span>
+                <span class="who-name" id="gateNamePartner">伴侣B</span>
+              </button>
+            </div>
+            <label class="gate-field">
+              <input type="password" id="gatePassword" autocomplete="current-password" placeholder="轻轻输入我们的暗号" />
+              <button type="button" class="field-eye" id="btnTogglePwd" aria-label="显示密码"><svg class="ic"><use href="#i-eye"/></svg></button>
+            </label>
+            <p class="gate-error" id="gateError">&nbsp;</p>
+            <button class="btn-primary block" id="btnUnlock">推开小门</button>
+            <p class="gate-foot"><svg class="ic xs heart-foot"><use href="#i-us"/></svg>注册入口是我的心~</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 常规滚动视图区（今日 / 日记 / 日历 / 相册 / 我们） ================= -->
+      <div class="scroll" id="scroll">
+
+        <!-- ========== TAB 1: 今日 ========== -->
+        <section class="view active" id="view-home">
+          <div class="home-head">
+            <div>
+              <p class="eyebrow" id="todayLabel">12月2日 · 星期三</p>
+              <h2 class="greet" id="greetText">晚上好，伴侣B</h2>
+            </div>
+            <div class="head-actions">
+              <button class="icon-btn" id="btnTheme" aria-label="切换主题"><svg class="ic"><use href="#i-palette"/></svg></button>
+              <button class="icon-btn" id="btnBell" aria-label="AI 提醒"><svg class="ic"><use href="#i-bell"/></svg><i class="badge-dot"></i></button>
+              <button class="icon-btn" id="btnOpenDrawerHome" aria-label="设置与侧边栏"><svg class="ic"><use href="#i-gear"/></svg></button>
+            </div>
+          </div>
+
+          <article class="hero">
+            <img class="hero-img" id="heroImg" src="photos/cover-hero.svg" alt="我们" />
+            <div class="hero-shade"></div>
+            <div class="hero-chip" id="heroChip">距 400 天还有 35 天</div>
+            <div class="hero-body">
+              <p class="hero-kicker">相爱的第</p>
+              <p class="hero-num"><span id="heroDays">365</span><small>天</small></p>
+              <p class="hero-meta" id="heroMeta">1 年 0 个月 0 天 · 自 2025.01.01</p>
+            </div>
+          </article>
+
+          <article class="card duo">
+            <div class="duo-card-top">
+              <span class="card-label">此刻的我们</span>
+              <span class="live-sync-pill" id="livePresencePill"><i class="online-dot"></i>实时连接中</span>
+            </div>
+            <div class="duo-row">
+              <button class="person" data-person="me">
+                <span class="person-av"><span class="mono-av"><svg class="ic"><use href="#i-us"/></svg></span><i class="person-mood">🌤️</i></span>
+                <span class="person-name">我</span>
+                <span class="person-text">满脑子都是伴侣B</span>
+                <span class="meter"><i></i></span>
+                <span class="meter-num">电量 <b>86</b>%</span>
+              </button>
+
+              <button class="miss" id="btnMiss" aria-label="想你了">
+                <span class="miss-pulse"></span>
+                <svg class="ic miss-ic"><use href="#i-us"/></svg>
+                <span class="miss-label">想你</span>
+              </button>
+
+              <button class="person" data-person="partner">
+                <span class="person-av"><img src="photos/avatar-partner.svg" alt="" /><i class="person-mood">🍓</i></span>
+                <span class="person-name">伴侣B</span>
+                <span class="person-text">软绵绵想贴贴</span>
+                <span class="meter warm"><i></i></span>
+                <span class="meter-num">电量 <b>72</b>%</span>
+              </button>
+            </div>
+            <p class="duo-foot" id="missLine">今天互相想了 <b>18</b> 次</p>
+          </article>
+
+          <article class="card question" id="questionCard">
+            <div class="card-label"><svg class="ic xs"><use href="#i-question"/></svg>今日一问</div>
+            <p class="q-text" id="qText">如果明天突然多出一天假期，最想和对方做什么？</p>
+            <div class="q-answers" id="qAnswers"></div>
+          </article>
+
+          <article class="card letter">
+            <div class="letter-head">
+              <span class="card-label"><svg class="ic xs"><use href="#i-spark"/></svg>小管家的悄悄话</span>
+              <button class="link-btn" id="btnNextWhisper">让小管家重写一句</button>
+            </div>
+            <p class="letter-text" id="whisperText"></p>
+            <p class="letter-sign">— DeepSeek 恋爱管家 · 只说给<span id="whisperTo">你</span>听</p>
+          </article>
+
+          <div class="sec-head">
+            <div>
+              <h3 class="sec-title">写给彼此的小纸条</h3>
+              <p class="sec-sub">贴在这里，对方手机上实时同步</p>
+            </div>
+            <button class="chip-btn" id="btnNewNote"><svg class="ic xs"><use href="#i-plus"/></svg>贴一张</button>
+          </div>
+          <div class="notes" id="notes"></div>
+
+          <div class="sec-head">
+            <div>
+              <h3 class="sec-title">接下来的日子</h3>
+              <p class="sec-sub">小管家会提前弹状态栏提醒</p>
+            </div>
+            <button class="link-btn" data-goto="calendar">全部</button>
+          </div>
+          <div class="upcoming" id="upcomingHome"></div>
+        </section>
+
+        <!-- ========== TAB 3: 日记 ========== -->
+        <section class="view" id="view-diary">
+          <div class="page-head">
+            <div>
+              <p class="eyebrow">MOOD DIARY</p>
+              <h2 class="page-title">心情日记</h2>
+            </div>
+            <button class="btn-dark" id="btnNewDiary"><svg class="ic xs"><use href="#i-pen"/></svg>写一篇</button>
+          </div>
+
+          <div class="mood-week card" id="moodWeek"></div>
+          <div class="filters" id="diaryFilters"></div>
+          <div class="diary-list" id="diaryList"></div>
+        </section>
+
+        <!-- ========== TAB 4: 日历 ========== -->
+        <section class="view" id="view-calendar">
+          <div class="page-head">
+            <div>
+              <p class="eyebrow">OUR DAYS</p>
+              <h2 class="page-title">纪念日</h2>
+            </div>
+            <button class="btn-dark" id="btnNewEvent"><svg class="ic xs"><use href="#i-plus"/></svg>记一个</button>
+          </div>
+
+          <article class="card origin">
+            <div>
+              <p class="origin-k">一切开始的那天</p>
+              <p class="origin-d">2025 年 1 月 1 日</p>
+            </div>
+            <div class="origin-r">
+              <p class="origin-n"><span id="originDays">365</span><small class="origin-day-unit">天</small></p>
+              <p class="origin-u">并且还在继续</p>
+            </div>
+          </article>
+
+          <article class="card cal">
+            <div class="cal-head">
+              <button class="icon-btn sm" id="calPrev" aria-label="上个月"><svg class="ic"><use href="#i-left"/></svg></button>
+              <div class="cal-title" id="calTitle"></div>
+              <button class="icon-btn sm" id="calNext" aria-label="下个月"><svg class="ic"><use href="#i-right"/></svg></button>
+            </div>
+            <div class="cal-week"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+            <div class="cal-grid" id="calGrid"></div>
+            <div class="cal-info" id="calInfo">点一下有小圆点的日子，看看那天藏着什么</div>
+          </article>
+
+          <div class="sec-head"><h3 class="sec-title">倒数中的日子</h3></div>
+          <div class="countdowns" id="countdowns"></div>
+        </section>
+
+        <!-- ========== TAB 5: 相册 ========== -->
+        <section class="view" id="view-album">
+          <div class="page-head">
+            <div>
+              <p class="eyebrow">OUR ALBUM</p>
+              <h2 class="page-title">我们的相册</h2>
+            </div>
+            <button class="btn-dark" id="btnNewPhoto"><svg class="ic xs"><use href="#i-upload"/></svg>上传</button>
+          </div>
+          <p class="album-note"><svg class="ic xs"><use href="#i-lock"/></svg>私密鉴权存储 · 共 <b id="photoCount">5</b> 张 · 按时间线归档</p>
+          <div class="filters" id="albumFilters"></div>
+          <div class="album-timeline" id="album"></div>
+        </section>
+
+        <!-- ========== TAB 6: 我们 ========== -->
+        <section class="view" id="view-us">
+          <div class="page-head">
+            <div>
+              <p class="eyebrow">LITTLE THINGS</p>
+              <h2 class="page-title">我们的小事</h2>
+            </div>
+            <button class="icon-btn" id="btnOpenDrawerUs" aria-label="打开设置与快捷导航"><svg class="ic"><use href="#i-gear"/></svg></button>
+          </div>
+
+          <!-- 🌅 独立愿望清单入口卡片（海边夕阳看海 · 置顶视觉焦点） -->
+          <article class="card tool wish-entry-card" id="wishCard">
+            <img class="wish-entry-bg" src="photos/cover-sunset.svg" alt="" />
+            <div class="wish-entry-shade"></div>
+            <div class="wish-entry-inner">
+              <div>
+                <p class="wish-entry-kicker">BUCKET LIST · 海边之约</p>
+                <h3 class="wish-entry-title">想和你一起做的事</h3>
+                <p class="wish-entry-sub">已点亮 <b id="wishDoneCard">2</b> / <span id="wishTotalCard">6</span> 个心愿</p>
+              </div>
+              <button class="wish-entry-btn" id="btnOpenWishStage">进入清单 ›</button>
+            </div>
+          </article>
+
+          <!-- 🌙 伴侣B的经期小暖炉（带主题封面 + 独立经期日历页入口） -->
+          <article class="card tool period-card themed-card" id="periodCard">
+            <div class="themed-banner" id="btnOpenPeriodStage">
+              <img class="themed-banner-bg" src="photos/cover-period.svg" alt="" />
+              <div class="themed-banner-shade"></div>
+              <div class="themed-banner-inner">
+                <div>
+                  <p class="themed-kicker">PERIOD CARE · DEEPSEEK 守护</p>
+                  <h3 class="themed-title">🌙 经期小暖炉</h3>
+                  <p class="themed-sub" id="periodSub">记录周期，随时送暖和哄哄</p>
+                </div>
+                <span class="themed-pill">经期日历 ›</span>
+              </div>
+            </div>
+            <div class="themed-body">
+              <div class="period-status-box" id="periodStatusBox" style="margin-top:0"></div>
+              <div class="period-comfort-row">
+                <button class="btn-soft period-btn" id="btnComfortTea">☕ 送红糖姜茶</button>
+                <button class="btn-soft period-btn" id="btnComfortAi">💗 求安慰</button>
+              </div>
+              <div class="period-comfort-msg" id="periodComfortMsg" hidden></div>
+              <div class="period-history" id="periodHistory"></div>
+            </div>
+          </article>
+
+          <article class="card tool" id="foodCard">
+            <div class="tool-head-between">
+              <div class="tool-head" style="margin-bottom:0">
+                <span class="tool-ic"><svg class="ic"><use href="#i-bowl"/></svg></span>
+                <div>
+                  <h3 class="tool-title">今天吃什么</h3>
+                  <p class="tool-sub">专治约会前的选择困难</p>
+                </div>
+              </div>
+              <button class="chip-btn" id="btnEditFoods">✎ 改菜单</button>
+            </div>
+            <div class="food" id="foodBox" style="margin-top:14px">
+              <p class="food-emoji" id="foodEmoji">🍲</p>
+              <p class="food-name" id="foodName">交给命运吧</p>
+            </div>
+            <button class="btn-primary block" id="btnFood">帮我们选一个</button>
+          </article>
+
+          <!-- 🎟️ 1. 宠爱兑换券 / 吵架和好券 -->
+          <article class="card tool coupon-card themed-card" id="couponCard">
+            <div class="themed-banner">
+              <img class="themed-banner-bg" src="photos/cover-coupon.svg" alt="" />
+              <div class="themed-banner-shade"></div>
+              <div class="themed-banner-inner">
+                <div>
+                  <p class="themed-kicker">LOVE COUPONS · 偏爱特权</p>
+                  <h3 class="themed-title">🎟️ 宠爱兑换券</h3>
+                  <p class="themed-sub">闹小别扭或想被偏爱时，随时亮券核销</p>
+                </div>
+                <button class="themed-pill" id="btnNewCoupon">+ 发一张券</button>
+              </div>
+            </div>
+            <div class="themed-body">
+              <div class="coupon-list" id="couponList"></div>
+            </div>
+          </article>
+
+          <!-- 🗺️ 4. 恋爱足迹地图 / 约会打卡本 -->
+          <article class="card tool footprint-card themed-card" id="footprintCard">
+            <div class="themed-banner">
+              <img class="themed-banner-bg" src="photos/cover-footprint.svg" alt="" />
+              <div class="themed-banner-shade"></div>
+              <div class="themed-banner-inner">
+                <div>
+                  <p class="themed-kicker">OUR FOOTPRINTS · 浪漫坐标</p>
+                  <h3 class="themed-title">🗺️ 恋爱足迹打卡本</h3>
+                  <p class="themed-sub" id="footprintStats">一起走过的城市与宝藏地点</p>
+                </div>
+                <button class="themed-pill" id="btnNewFootprint">+ 打卡</button>
+              </div>
+            </div>
+            <div class="themed-body">
+              <div class="fp-list" id="footprintList"></div>
+            </div>
+          </article>
+
+          <!-- 🎲 6. 约会抽签盒 & 睡前真心话 -->
+          <article class="card tool funbox-card themed-card" id="funBoxCard">
+            <div class="themed-banner">
+              <img class="themed-banner-bg" src="photos/cover-funbox.svg" alt="" />
+              <div class="themed-banner-shade"></div>
+              <div class="themed-banner-inner">
+                <div>
+                  <p class="themed-kicker">DATE &amp; TRUTH · 星夜抽签</p>
+                  <h3 class="themed-title">🎲 约会抽签 &amp; 真心话</h3>
+                  <p class="themed-sub">周末灵感与睡前双人默契小问题</p>
+                </div>
+              </div>
+            </div>
+            <div class="themed-body">
+              <div class="fun-tabs" id="funTabs" style="margin-bottom:10px">
+                <button class="fun-tab active" data-fun="date">🎲 周末去哪玩</button>
+                <button class="fun-tab" data-fun="truth">🌙 睡前真心话</button>
+              </div>
+              <div class="fun-stage" id="funStage" style="margin-top:4px">
+                <div class="fun-tag" id="funTag">🎲 周末约会灵感</div>
+                <p class="fun-text" id="funText">点下方按钮，抽一张属于今天的小安排～</p>
+              </div>
+              <div class="period-comfort-row">
+                <button class="btn-primary period-btn" id="btnDrawFun">✨ 抽一张</button>
+                <button class="btn-soft period-btn" id="btnSendFunToChat">💬 发去树洞聊</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card tool capsule" id="capsuleCard">
+            <div class="tool-head-between">
+              <div class="tool-head" style="margin-bottom:0">
+                <span class="tool-ic"><svg class="ic"><use href="#i-capsule"/></svg></span>
+                <div>
+                  <h3 class="tool-title">时光胶囊</h3>
+                  <p class="tool-sub">写给未来的信，到日子才能拆开</p>
+                </div>
+              </div>
+              <button class="chip-btn" id="btnNewCapsule"><svg class="ic xs"><use href="#i-plus"/></svg>写一封</button>
+            </div>
+            <div class="capsule-list" id="capsuleList" style="margin-top:14px"></div>
+          </article>
+
+          <article class="card tool" id="magCard">
+            <div class="tool-head-between">
+              <div class="tool-head" style="margin-bottom:0">
+                <span class="tool-ic"><svg class="ic"><use href="#i-book"/></svg></span>
+                <div>
+                  <h3 class="tool-title">恋爱月刊</h3>
+                  <p class="tool-sub">小管家把每月的日记便签排成手账</p>
+                </div>
+              </div>
+              <button class="chip-btn" id="btnGenMag"><svg class="ic xs"><use href="#i-spark"/></svg>生成本月</button>
+            </div>
+            <div class="mag-list" id="magList" style="margin-top:12px"></div>
+          </article>
+
+          <p class="us-drawer-hint">← 从右边缘左拉，或点右上角 ⚙ 打开个人资料与更多设置</p>
+        </section>
+      </div>
+
+      <!-- ================= TAB 2: 三人专属群聊（我们的树洞 · 伴侣B柔光背景） ================= -->
+      <section class="chat-stage" id="view-chat" hidden>
+        <div class="chat-backdrop-bg" id="chatBackdropBg" aria-hidden="true"></div>
+        <header class="chat-header">
+          <div class="chat-title-group">
+            <div class="chat-avatars" id="chatHeaderAvatars"></div>
+            <div class="chat-title-text">
+              <h2 class="chat-room-name">我们的树洞 <small>(3)</small></h2>
+              <p class="chat-room-sub" id="chatPresenceSub">伴侣B · 恋爱管家随时待命</p>
+            </div>
+          </div>
+          <div class="chat-menu-anchor">
+            <button class="icon-btn sm" id="btnChatMenu" aria-label="树洞菜单"><svg class="ic"><use href="#i-menu"/></svg></button>
+            <div class="chat-menu-pop" id="chatMenuPop" hidden>
+              <button class="chat-menu-item" id="btnChatSearch"><svg class="ic xs"><use href="#i-search"/></svg>查找聊天记录</button>
+              <label class="chat-menu-item" style="cursor:pointer"><svg class="ic xs"><use href="#i-photo"/></svg>自定义树洞壁纸<input type="file" id="chatWpInput" accept="image/*" hidden /></label>
+              <button class="chat-menu-item" id="btnResetChatWp">↺ 恢复默认壁纸</button>
+              <button class="chat-menu-item" id="btnToggleChatBg">🌸 树洞背景：开</button>
+              <button class="chat-menu-item danger" id="btnClearChatOpen"><svg class="ic xs"><use href="#i-trash"/></svg>清空全部聊天记录</button>
+            </div>
+          </div>
+        </header>
+
+        <div class="chat-messages" id="chatMessages"></div>
+
+        <!-- 树洞长按消息贴表情浮层 -->
+        <div class="msg-react-pop" id="msgReactPop" hidden>
+          <div class="mrp-emojis" id="mrpEmojis">
+            <button type="button" data-mrp="💗">💗</button>
+            <button type="button" data-mrp="🤍">🤍</button>
+            <button type="button" data-mrp="😂">😂</button>
+            <button type="button" data-mrp="🥺">🥺</button>
+            <button type="button" data-mrp="😘">😘</button>
+            <button type="button" data-mrp="🔥">🔥</button>
+            <button type="button" data-mrp="👍">👍</button>
+            <button type="button" data-mrp="🎉">🎉</button>
+          </div>
+          <button type="button" class="mrp-save-stk" id="btnMrpSaveSticker" hidden>⭐ 存为表情包</button>
+        </div>
+
+        <div class="chat-typing-bar" id="chatTypingBar" hidden>
+          <span class="typing-dots"><i></i><i></i><i></i></span>
+          <span id="chatTypingText">恋爱管家正在认真整理手账…</span>
+        </div>
+
+        <div class="chat-composer-wrap">
+          <div class="butler-chips" id="butlerChips">
+            <button class="b-chip" data-prompt="@小管家 ">✦ @小管家</button>
+            <button class="b-chip" data-prompt="@小管家 帮我们记个日子：">📅 记日子</button>
+            <button class="b-chip" data-prompt="@小管家 帮我贴张便签：">📝 贴便签</button>
+            <button class="b-chip" data-prompt="@小管家 给对方弹一条温柔的状态栏提醒，哄哄TA">💌 弹通知哄TA</button>
+            <button class="b-chip" data-prompt="@小管家 往愿望清单加一条：">✨ 加愿望</button>
+            <button class="b-chip" data-prompt="@小管家 结合我们最近的心情推荐今晚吃什么">🍽️ 今晚吃啥</button>
+          </div>
+          <div class="emoji-tray" id="emojiTray" hidden>
+            <div class="et-tabs">
+              <button type="button" class="et-tab active" data-et-tab="emoji">😊 默认表情</button>
+              <button type="button" class="et-tab" data-et-tab="sticker">⭐ 收藏表情包</button>
+              <button type="button" class="et-manage-btn" id="btnManageStickers" hidden>管理</button>
+            </div>
+            <div class="et-emoji-grid" id="emojiGrid"></div>
+            <div class="et-sticker-grid" id="stickerGrid" hidden></div>
+            <input type="file" id="stickerAddInput" accept="image/png,image/jpeg,image/webp,image/gif" hidden />
+          </div>
+          <div class="voice-rec-bar" id="voiceRecBar" hidden>
+            <span class="voice-rec-dot"></span>
+            <span class="voice-rec-label">正在录音 <b id="voiceRecTime">0:00</b></span>
+            <button class="chip-btn" id="btnVoiceCancel">取消</button>
+            <button class="chip-btn voice-send-pill" id="btnVoiceSend">发送语音</button>
+          </div>
+          <div class="chat-composer">
+            <label class="chat-img-btn" aria-label="发图片或视频" title="发照片 / GIF / 视频">
+              <svg class="ic"><use href="#i-photo"/></svg>
+              <input type="file" id="chatImgInput" accept="image/*,video/*" hidden />
+            </label>
+            <label class="chat-img-btn" aria-label="发文档或文件" title="发 Word / 文本 / 视频文件">
+              📎
+              <input type="file" id="chatFileInput" accept=".docx,.doc,.txt,.md,.csv,.json,.pdf,video/*,image/gif" hidden />
+            </label>
+            <button class="chat-img-btn" id="btnVoiceRecord" aria-label="发语音">🎙️</button>
+            <button class="chat-img-btn" id="btnToggleEmoji" aria-label="表情与收藏包">😊</button>
+            <textarea id="chatInput" rows="1" maxlength="1000" placeholder="说点悄悄话"></textarea>
+            <button class="chat-send-btn" id="btnSendChat" aria-label="发送"><svg class="ic"><use href="#i-send"/></svg></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 底部 6 栏悬浮导航 ================= -->
+      <nav class="tabbar" id="tabbar">
+        <button class="tab active" data-tab="home"><svg class="ic"><use href="#i-home"/></svg><span>今日</span></button>
+        <button class="tab" data-tab="chat"><span class="tab-ic-wrap"><svg class="ic"><use href="#i-chat"/></svg><i class="unread-dot" id="chatUnreadDot" hidden></i></span><span>树洞</span></button>
+        <button class="tab" data-tab="diary"><svg class="ic"><use href="#i-book"/></svg><span>日记</span></button>
+        <button class="tab" data-tab="calendar"><svg class="ic"><use href="#i-cal"/></svg><span>日历</span></button>
+        <button class="tab" data-tab="album"><svg class="ic"><use href="#i-photo"/></svg><span>相册</span></button>
+        <button class="tab" data-tab="us"><svg class="ic"><use href="#i-us"/></svg><span>我们</span></button>
+      </nav>
+
+      <!-- ================= 底部弹层组 ================= -->
+      <div class="sheet-mask" id="sheetNote" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>写一张小纸条</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <textarea id="noteText" rows="4" maxlength="90" placeholder="比如：今天降温了，出门记得多穿一件哦"></textarea>
+          <div class="paper-picks" id="paperPicks">
+            <button class="paper active" data-paper="cream" aria-label="奶油"></button>
+            <button class="paper" data-paper="blush" aria-label="樱粉"></button>
+            <button class="paper" data-paper="mint" aria-label="青瓷"></button>
+            <button class="paper" data-paper="lilac" aria-label="淡紫"></button>
+          </div>
+          <button class="btn-primary block" id="btnSaveNote">贴上去</button>
+        </div>
+      </div>
+
+      <div class="sheet-mask" id="sheetDiary" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>今天的心情是</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <div class="mood-grid" id="diaryMoodGrid"></div>
+          <input id="diaryTitle" type="text" maxlength="24" placeholder="给今天起个小标题（可以不写）" />
+          <textarea id="diaryBody" rows="4" placeholder="今天发生了什么想告诉对方的小事？"></textarea>
+          <div class="diary-photo-pick">
+            <label class="chip-btn">
+              <svg class="ic xs"><use href="#i-photo"/></svg><span id="diaryPhotoLabel">配一张照片（可选）</span>
+              <input type="file" id="diaryPhotoInput" accept="image/*" hidden />
+            </label>
+            <button class="link-btn" id="btnClearDiaryPhoto" hidden>移除照片</button>
+          </div>
+          <button class="btn-primary block" id="btnSaveDiary">收进日记本</button>
+        </div>
+      </div>
+
+      <div class="sheet-mask" id="sheetEvent" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>记下一个日子</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <input id="eventTitle" type="text" maxlength="24" placeholder="比如：伴侣B的生日 / 一起去看海" />
+          <input id="eventDate" type="date" />
+          <label class="switch-row"><span><b>让小管家提前提醒</b><small>提前 7 天和 3 天弹状态栏通知</small></span><input type="checkbox" id="eventRemind" checked /><i class="switch"></i></label>
+          <button class="btn-primary block" id="btnSaveEvent">记下来</button>
+        </div>
+      </div>
+
+      <div class="sheet-mask" id="sheetStatus" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>此刻的你</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <div class="mood-grid" id="statusMoodGrid"></div>
+          <input id="statusCustomText" type="text" maxlength="20" placeholder="写一句此刻的小状态…" />
+          <p class="field-caption" style="margin-bottom:14px">🔋 电量已自动实时同步你的手机真实电量</p>
+          <button class="btn-primary block" id="btnSaveStatus">同步给对方</button>
+        </div>
+      </div>
+
+      <div class="sheet-mask" id="sheetAnswer" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>悄悄写下你的答案</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <p class="sheet-hint" id="answerQ"></p>
+          <textarea id="answerText" rows="3" maxlength="160" placeholder="两个人都答完，才能解锁看到对方的答案哦"></textarea>
+          <button class="btn-primary block" id="btnSaveAnswer">交卷</button>
+        </div>
+      </div>
+
+      <div class="sheet-mask" id="sheetPhoto" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>上传珍贵瞬间（照片 / GIF / 视频）</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <label class="photo-drop" id="photoDropLabel">
+            <img id="photoPreviewImg" src="" alt="" hidden />
+            <video id="photoPreviewVideo" muted playsinline loop hidden style="width:100%;height:100%;object-fit:cover;border-radius:14px"></video>
+            <span id="photoDropHint"><svg class="ic"><use href="#i-upload"/></svg>点这里选照片、GIF 动图或小视频</span>
+            <input type="file" id="albumPhotoInput" accept="image/*,video/*" hidden />
+          </label>
+          <input id="photoTitleInput" type="text" maxlength="24" placeholder="给这个瞬间起个名字（如：樱花树下）" />
+          <div class="cat-picks" id="uploadPhotoCats">
+            <button type="button" class="cat-opt active" data-cat="日常">日常</button>
+            <button type="button" class="cat-opt" data-cat="约会">约会</button>
+            <button type="button" class="cat-opt" data-cat="旅行">旅行</button>
+            <button type="button" class="cat-opt" data-cat="古风">古风</button>
+            <button type="button" class="cat-opt" data-cat="纪念">纪念</button>
+          </div>
+          <textarea id="photoStoryInput" rows="2" maxlength="140" placeholder="记录背后的小故事（可选）"></textarea>
+          <button class="btn-primary block" id="btnSavePhoto">存入私密相册</button>
+        </div>
+      </div>
+
+      <div class="sheet-mask" id="sheetWish" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>✨ 添一件想一起做的事</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <input id="wishInput" type="text" maxlength="60" placeholder="比如：一起去北海道看雪" />
+          <label class="photo-drop wish-drop" style="height:112px;margin:10px 0">
+            <img id="wishCoverPreview" src="" alt="" hidden />
+            <span id="wishCoverHint"><svg class="ic"><use href="#i-photo"/></svg>配一张精美心愿封面图 / GIF（可选）</span>
+            <input type="file" id="wishCoverInput" accept="image/*" hidden />
+          </label>
+          <button class="link-btn" id="btnClearWishCover" hidden style="margin-bottom:8px">移除封面图</button>
+          <button class="btn-primary block" id="btnSaveWish">加入心愿清单</button>
+        </div>
+      </div>
+
+      <!-- 伴侣B专属：完成心愿时上传圆梦照片 & 写下感言 -->
+      <div class="sheet-mask" id="sheetWishComplete" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3 id="wcSheetHead">🎆 记录我们的圆梦时刻</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <p class="sheet-hint" id="wcWishTitle" style="font-weight:600;color:var(--ink);margin-bottom:8px"></p>
+          <input id="wcDateInput" type="date" style="margin-bottom:8px" />
+          <label class="photo-drop wish-drop" style="height:126px;margin-bottom:8px">
+            <img id="wcPhotoPreview" src="" alt="" hidden />
+            <span id="wcPhotoHint"><svg class="ic"><use href="#i-photo"/></svg>上传完成这件事的纪念合照 / GIF（可选）</span>
+            <input type="file" id="wcPhotoInput" accept="image/*" hidden />
+          </label>
+          <button class="link-btn" id="btnClearWcPhoto" hidden style="margin-bottom:6px">移除纪念照</button>
+          <textarea id="wcNoteInput" rows="3" maxlength="360" placeholder="写几句圆梦感言吧～比如那天的风、你的笑容和此刻的心情…"></textarea>
+          <button class="btn-primary block" id="btnSaveWishComplete">🎆 点亮心愿并珍藏感言</button>
+          <button class="link-btn block" id="btnUncheckWish" hidden style="text-align:center;margin-top:8px">改回「未完成」状态</button>
+        </div>
+      </div>
+
+      <div class="sheet-mask" id="sheetCapsule" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>封存一颗时光胶囊</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <input id="capTitleInput" type="text" maxlength="30" placeholder="信件标题（如：给五周年的伴侣B）" />
+          <p class="field-caption">在这天到来之前，谁都无法提前拆开：</p>
+          <input id="capDateInput" type="date" value="2027-01-01" />
+          <textarea id="capBodyInput" rows="4" maxlength="2000" placeholder="写下想对未来的 TA 说的话…"></textarea>
+          <button class="btn-primary block" id="btnSaveCapsule">锁进时光里</button>
+        </div>
+      </div>
+
+      <div class="sheet-mask" id="sheetReader" hidden>
+        <div class="sheet sheet-tall">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head">
+            <h3 id="readerTitle">手账正文</h3>
+            <div style="display:flex;align-items:center;gap:6px">
+              <button class="chip-btn" id="btnReaderRewrite" hidden>🔄 重写</button>
+              <button class="icon-btn sm" id="btnReaderDelete" hidden aria-label="删除"><svg class="ic"><use href="#i-trash"/></svg></button>
+              <button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button>
+            </div>
+          </div>
+          <div class="reader-body" id="readerBody"></div>
+        </div>
+      </div>
+
+      <div class="sheet-mask" id="sheetProfile" hidden>
+        <div class="sheet sheet-profile">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>我的资料与专属暗号</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <div class="profile-av-row">
+            <span class="profile-av-preview" id="profileAvPreview"></span>
+            <div style="display:flex;flex-direction:column;gap:6px">
+              <label class="chip-btn" style="width:fit-content">
+                <svg class="ic xs"><use href="#i-photo"/></svg>更换我的头像
+                <input type="file" id="profileAvInput" accept="image/*" hidden />
+              </label>
+              <span class="profile-device-tag" id="profileDeviceTag">🔒 已绑定本机专属守护</span>
+            </div>
+          </div>
+
+          <label class="field-label">我在对方那里的昵称</label>
+          <input id="profileNickInput" type="text" maxlength="12" placeholder="比如：伴侣A / 伴侣B" />
+
+          <label class="field-label">我给对方的专属爱称备注</label>
+          <input id="profileAliasInput" type="text" maxlength="12" placeholder="比如：伴侣B宝宝 / 小甜心（留空用对方昵称）" />
+
+          <label class="field-label">修改双人共享新暗号（留空则不修改）</label>
+          <input id="profileNewPwd" type="password" placeholder="至少 4 位，建议改掉默认日期" />
+
+          <div class="security-qa-box" id="securityQaBox">
+            <label class="field-label">🔒 改暗号密保验证：<b>1+1等于几</b></label>
+            <input id="profileSecAnswer" type="text" maxlength="20" placeholder="修改暗号时必须回答正确哦" />
+          </div>
+
+          <button class="btn-primary block" style="margin-top:6px" id="btnSaveProfile">保存设置</button>
+          <button class="btn-soft block" style="margin-top:10px" id="btnUnbindDevice">🔓 解除本机绑定（换新手机/切号用）</button>
+        </div>
+      </div>
+
+      <!-- 编辑相册照片文字弹层 -->
+      <div class="sheet-mask" id="sheetEditPhoto" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>修改照片文字</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <label class="field-label">照片标题</label>
+          <input id="editPhotoTitle" type="text" maxlength="24" placeholder="给这张照片起个名字" />
+          <label class="field-label">照片分类</label>
+          <div class="cat-picks" id="editPhotoCats">
+            <button type="button" class="cat-opt active" data-cat="日常">日常</button>
+            <button type="button" class="cat-opt" data-cat="约会">约会</button>
+            <button type="button" class="cat-opt" data-cat="旅行">旅行</button>
+            <button type="button" class="cat-opt" data-cat="古风">古风</button>
+            <button type="button" class="cat-opt" data-cat="纪念">纪念</button>
+          </div>
+          <label class="field-label">背后的小故事</label>
+          <textarea id="editPhotoStory" rows="3" maxlength="160" placeholder="写下这张照片的故事…"></textarea>
+          <button class="btn-primary block" id="btnSaveEditPhoto">保存修改</button>
+        </div>
+      </div>
+
+      <!-- 经期记录弹层 -->
+      <div class="sheet-mask" id="sheetPeriod" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>记录经期开始</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <label class="field-label">开始日期</label>
+          <input id="periodStartInput" type="date" />
+          <label class="field-label">今天感觉怎么样？</label>
+          <div class="pain-picks" id="painPicks">
+            <button class="pain-opt" data-pain="0">😌 很轻松</button>
+            <button class="pain-opt active" data-pain="1">🫧 轻微酸胀</button>
+            <button class="pain-opt" data-pain="2">🥺 有点难受</button>
+            <button class="pain-opt" data-pain="3">💗 比较痛求哄</button>
+          </div>
+          <label class="field-label">小备注（想喝什么/哪里不舒服）</label>
+          <input id="periodNoteInput" type="text" maxlength="80" placeholder="比如：想喝热红豆奶茶、要贴暖宝宝" />
+          <button class="btn-primary block" id="btnSavePeriodStart">记下来，通知对方照顾我</button>
+        </div>
+      </div>
+
+      <div class="sheet-mask" id="sheetServer" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>专属云端服务器线路</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <p class="sheet-hint">默认连接当前服务器地址，如需手动指定后端地址可在此修改：</p>
+          <input id="serverUrlInput" type="text" placeholder="https://..." />
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+            <button class="btn-soft" id="btnResetServerUrl">恢复内置自动线路</button>
+            <button class="btn-primary" id="btnSaveServerUrl">保存并重连</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 编辑今天吃什么菜单弹层 -->
+      <div class="sheet-mask" id="sheetFoods" hidden>
+        <div class="sheet sheet-tall">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>我们的美食菜单</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <div class="food-add-row">
+            <input id="foodEmojiInput" type="text" maxlength="4" value="🍽️" style="width:54px;text-align:center;margin-bottom:0" />
+            <input id="foodNameInput" type="text" maxlength="24" placeholder="添加想吃的菜或店名…" style="flex:1;margin-bottom:0" />
+            <button class="btn-dark" id="btnAddFood">添加</button>
+          </div>
+          <div class="food-manage-list" id="foodManageList"></div>
+        </div>
+      </div>
+
+
+      <!-- 查找小窝聊天记录（3个月缓存全套检索） -->
+      <div class="sheet-mask" id="sheetChatSearch" hidden>
+        <div class="sheet sheet-tall">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>查找聊天记录</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <div class="search-bar-row">
+            <input id="chatSearchInput" type="text" maxlength="40" placeholder="搜索关键词（如：火锅、晚安、纪念日）…" style="flex:1;margin-bottom:0" />
+            <button class="btn-dark" id="btnRunChatSearch">搜索</button>
+          </div>
+          <div class="filters" id="chatSearchFilters" style="margin:10px 0 8px;padding:0;flex-shrink:0">
+            <button class="filter active" data-cs-filter="all">全部</button>
+            <button class="filter" data-cs-filter="me">我</button>
+            <button class="filter" data-cs-filter="partner" id="csPartnerBtn">对方</button>
+            <button class="filter" data-cs-filter="image">🖼️ 只看图片</button>
+          </div>
+          <div class="search-date-row">
+            <span class="field-caption" style="margin:0">按日期筛选（保留最近 3 个月）：</span>
+            <input id="chatSearchDate" type="date" style="width:140px;padding:6px 9px;margin:0;font-size:12px" />
+          </div>
+          <div class="chat-search-results" id="chatSearchResults">
+            <p class="empty">输入关键词、点选发送人或日期，即可查找近 3 个月记录</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= 右侧拉出侧边抽屉（左拉或点 ⚙ 打开） ================= -->
+      <div class="drawer-mask" id="sideDrawer" hidden>
+        <aside class="drawer-panel">
+          <div class="drawer-head">
+            <span class="drawer-brand">Love<span>Space</span> · 设置与直达</span>
+            <button class="icon-btn sm" id="btnCloseDrawer" aria-label="关闭"><svg class="ic"><use href="#i-close"/></svg></button>
+          </div>
+
+          <button class="drawer-profile-card" id="btnOpenProfile">
+            <span class="drawer-av" id="drawerAv"></span>
+            <div class="drawer-profile-info">
+              <div class="drawer-nick" id="drawerNick">我</div>
+              <div class="drawer-sub" id="connStatusSub">云端专属通道已加密连接</div>
+            </div>
+            <span class="drawer-edit-tag">资料 ›</span>
+          </button>
+
+          <div class="drawer-sec-title">快捷直达 · 我们的小事</div>
+          <div class="drawer-grid">
+            <button class="drawer-jump" data-jump-card="wishCard"><span>🌅</span>愿望清单</button>
+            <button class="drawer-jump" data-jump-card="periodCard"><span>🌙</span>经期小暖炉</button>
+            <button class="drawer-jump" data-jump-card="couponCard"><span>🎟️</span>宠爱兑换券</button>
+            <button class="drawer-jump" data-jump-card="footprintCard"><span>🗺️</span>恋爱足迹本</button>
+            <button class="drawer-jump" data-jump-card="funBoxCard"><span>🎲</span>抽签真心话</button>
+            <button class="drawer-jump" data-jump-card="foodCard"><span>🍲</span>今天吃什么</button>
+            <button class="drawer-jump" data-jump-card="capsuleCard"><span>💌</span>时光胶囊</button>
+            <button class="drawer-jump" data-jump-card="magCard"><span>📖</span>恋爱月刊</button>
+          </div>
+
+          <div class="drawer-sec-title">主题皮肤（4 套氛围）</div>
+          <div class="theme-picks" id="themePicks">
+            <button class="season-opt active" data-theme-pick="sakura">🌸 樱花古风</button>
+            <button class="season-opt" data-theme-pick="academy">🎀 学院心动</button>
+            <button class="season-opt" data-theme-pick="sunset">🌅 海边日落</button>
+            <button class="season-opt" data-theme-pick="starlight">🌌 星夜梦境</button>
+          </div>
+          <div class="drawer-row-btns">
+            <button class="chip-btn" id="btnToggleSfx">🔊 音效：开</button>
+          </div>
+          <div class="drawer-sec-title">四季氛围特效</div>
+          <div class="season-picks" id="seasonPicks">
+            <button class="season-opt active" data-season="auto">自动</button>
+            <button class="season-opt" data-season="spring">🌸 春樱</button>
+            <button class="season-opt" data-season="summer">☀️ 夏阳</button>
+            <button class="season-opt" data-season="autumn">🍁 秋枫</button>
+            <button class="season-opt" data-season="winter">❄️ 冬雪</button>
+            <button class="season-opt" data-season="off">关闭</button>
+          </div>
+
+          <div class="drawer-sec-title">小管家的提醒</div>
+          <div class="drawer-card">
+            <div class="switches" style="margin-bottom:8px">
+              <label class="switch-row"><span><b>纪念日提前提醒</b><small>提前 7 天和 3 天弹窗</small></span><input type="checkbox" id="swAnniv" checked /><i class="switch"></i></label>
+              <label class="switch-row"><span><b>悄悄关心对方</b><small>低落或低电量时提醒</small></span><input type="checkbox" id="swMood" checked /><i class="switch"></i></label>
+              <label class="switch-row"><span><b>每月恋爱手账</b><small>月底自动编撰月刊</small></span><input type="checkbox" id="swMag" checked /><i class="switch"></i></label>
+            </div>
+            <button class="btn-soft block" id="btnTestNotify" style="height:40px;font-size:13px"><svg class="ic xs"><use href="#i-bell"/></svg>测试状态栏提醒</button>
+          </div>
+
+          <div class="drawer-sec-title">系统与守护</div>
+          <div class="drawer-list-btns">
+            <button class="drawer-item" id="btnBatteryKeepAlive"><span>🔔 后台常驻弹窗守护（像QQ一样）</span><small id="keepAliveStatus">去开启 ›</small></button>
+            <button class="drawer-item" id="btnOpenAiCfg"><span>🤖 AI 备用大模型通道</span><small id="aiChannelTag">内置默认</small></button>
+            <button class="drawer-item" id="btnCheckUpdate"><span>✨ 检查更新</span><small>v5.0.0</small></button>
+            <button class="drawer-item" id="btnOpenServerCfg"><span>🌐 服务器线路</span><small>自动择优</small></button>
+            <button class="drawer-item" id="btnSwitchAccount"><span>🔄 切换身份 / 登录门</span><small>›</small></button>
+          </div>
+        </aside>
+      </div>
+
+      <!-- ================= 独立全屏：经期小暖炉专属日历页 ================= -->
+      <section class="wish-stage period-stage" id="periodStage" hidden>
+        <div class="wish-stage-bg period-stage-bg"></div>
+        <div class="wish-stage-gradient period-stage-grad"></div>
+        <header class="wish-stage-bar">
+          <button class="wish-bar-btn" id="btnClosePeriodStage">← 返回</button>
+          <span class="wish-bar-title">🌙 经期小暖炉</span>
+          <button class="wish-bar-btn accent" id="btnPeriodAction">🌙 经期来了</button>
+        </header>
+        <div class="wish-stage-scroll" style="padding-top:26px">
+          <div class="period-ai-hero">
+            <div class="period-ai-top">
+              <span class="period-ai-badge">✨ DeepSeek 定时周期预测</span>
+              <button class="period-ai-btn" id="btnPeriodAiPredict">↻ 重新预测</button>
+            </div>
+            <div id="periodAiSummary" class="period-ai-summary">正在载入周期分析…</div>
+            <div id="periodAiTip" class="period-ai-tip"></div>
+          </div>
+
+          <div class="wish-stage-card" style="margin-bottom:14px">
+            <div class="cal-head" style="margin-bottom:10px">
+              <button class="icon-btn sm" id="pCalPrev" aria-label="上月"><svg class="ic"><use href="#i-left"/></svg></button>
+              <h3 class="cal-title" id="pCalTitle">2026 年 12 月</h3>
+              <button class="icon-btn sm" id="pCalNext" aria-label="下月"><svg class="ic"><use href="#i-right"/></svg></button>
+            </div>
+            <div class="cal-weeks"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+            <div class="cal-grid" id="pCalGrid"></div>
+            <div class="pcal-legend">
+              <span><i class="pl-dot period"></i>经期</span>
+              <span><i class="pl-dot pred"></i>预测经期</span>
+              <span><i class="pl-dot ovul"></i>排卵期/排卵日</span>
+              <span><i class="pl-dot safe"></i>安全期</span>
+            </div>
+            <div class="cal-info" id="pCalInfo" style="margin-top:10px">轻点任意日期查看当天的周期阶段与照顾建议～</div>
+          </div>
+
+          <div class="wish-stage-card">
+            <div class="period-comfort-row" style="margin-bottom:10px">
+              <button class="btn-soft period-btn" id="btnStageTea">☕ 送红糖姜茶</button>
+              <button class="btn-soft period-btn" id="btnStageAi">💗 求安慰</button>
+            </div>
+            <div class="period-comfort-msg" id="periodStageComfort" hidden></div>
+            <div class="drawer-sec-title" style="margin:8px 2px 6px">历史经期记录</div>
+            <div class="period-history" id="periodStageHistory"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 独立全屏：海边夕阳愿望清单页 ================= -->
+      <section class="wish-stage" id="wishStage" hidden>
+        <div class="wish-stage-bg"></div>
+        <div class="wish-stage-gradient"></div>
+        <header class="wish-stage-bar">
+          <button class="wish-bar-btn" id="btnCloseWishStage">← 返回</button>
+          <span class="wish-bar-title">想和你一起做的事</span>
+          <button class="wish-bar-btn accent" id="btnNewWish">+ 添一件</button>
+        </header>
+        <div class="wish-stage-scroll">
+          <div class="wish-stage-hero">
+            <p class="wish-hero-quote">“想在海边夕阳落下去之前，和你把这些小事一件件做完。”</p>
+            <div class="wish-hero-stat">已完成 <b id="wishDone">2</b> / <span id="wishTotal">6</span> 件</div>
+            <div class="wish-progress" style="background:rgba(255,255,255,.35)"><i id="wishBar"></i></div>
+          </div>
+          <div class="wish-stage-card">
+            <div class="wishes" id="wishes"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 清空树洞聊天记录 -->
+      <div class="sheet-mask" id="sheetClearChat" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>清空「我们的树洞」聊天记录</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <p class="sheet-hint">此操作会永久清空树洞里的全部聊天消息，请输入管理员清除密码确认：</p>
+          <input id="clearChatPwdInput" type="password" inputmode="numeric" placeholder="请输入清除权限密码" />
+          <button class="btn-primary block" style="background:#c75b69" id="btnConfirmClearChat">确认清空全部聊天记录</button>
+        </div>
+      </div>
+
+      <!-- 发现新版本推送更新弹层 -->
+      <div class="sheet-mask" id="sheetUpdate" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>✨ 发现新版本</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <p class="sheet-hint" id="updateNotes"></p>
+          <button class="btn-primary block" id="btnDownloadUpdate">立即下载并更新</button>
+        </div>
+      </div>
+
+      <!-- 发一张宠爱兑换券 -->
+      <div class="sheet-mask" id="sheetCoupon" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>🎟️ 发一张专属宠爱券</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <div class="food-add-row" style="margin-bottom:10px">
+            <input id="couponEmojiInput" type="text" maxlength="4" value="🎟️" style="width:58px;text-align:center" />
+            <input id="couponTitleInput" type="text" maxlength="28" placeholder="例如：无条件原谅券 / 抱抱券" />
+          </div>
+          <textarea id="couponDescInput" rows="3" maxlength="120" placeholder="写下使用规则或甜甜的承诺（选填）"></textarea>
+          <button class="btn-primary block" id="btnSaveCoupon">放进 TA 的券包</button>
+        </div>
+      </div>
+
+      <!-- 记一处恋爱足迹 -->
+      <div class="sheet-mask" id="sheetFootprint" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>🗺️ 点亮一处恋爱足迹</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <div class="food-add-row" style="margin-bottom:8px">
+            <input id="fpCityInput" type="text" maxlength="18" placeholder="城市（如：杭州）" style="width:42%" />
+            <input id="fpDateInput" type="date" style="flex:1" />
+          </div>
+          <input id="fpPlaceInput" type="text" maxlength="40" placeholder="地点 / 店名（如：西湖断桥看日落）" />
+          <div class="fp-stars-pick" id="fpStarsPick">
+            <span>心动指数：</span>
+            <button type="button" class="fp-star active" data-star="1">★</button>
+            <button type="button" class="fp-star active" data-star="2">★</button>
+            <button type="button" class="fp-star active" data-star="3">★</button>
+            <button type="button" class="fp-star active" data-star="4">★</button>
+            <button type="button" class="fp-star active" data-star="5">★</button>
+          </div>
+          <textarea id="fpNoteInput" rows="3" maxlength="200" placeholder="记下那天的风景、美食或有趣小事…"></textarea>
+          <div class="diary-photo-pick" style="margin-bottom:12px">
+            <label class="chip-btn">
+              <svg class="ic xs"><use href="#i-photo"/></svg><span id="fpPhotoLabel">配一张打卡照（可选）</span>
+              <input type="file" id="fpPhotoInput" accept="image/*" hidden />
+            </label>
+            <button class="link-btn" id="btnClearFpPhoto" hidden>移除照片</button>
+          </div>
+          <button class="btn-primary block" id="btnSaveFootprint">点亮这处足迹</button>
+        </div>
+      </div>
+
+      <!-- 🤖 AI 备用大模型 API 替换通道 -->
+      <div class="sheet-mask" id="sheetAiCfg" hidden>
+        <div class="sheet">
+          <i class="sheet-grip"></i>
+          <div class="sheet-head"><h3>🤖 AI 大模型替换通道</h3><button class="icon-btn sm" data-close><svg class="ic"><use href="#i-close"/></svg></button></div>
+          <p class="sheet-hint">当默认 DeepSeek 通道波动或额度耗尽时，可随时切换至任意兼容 OpenAI 格式的 API：</p>
+          <label class="switch-row" style="margin-bottom:10px">
+            <span><b>启用自定义备用 API 通道</b><small id="aiSavedKeyHint">关闭则使用服务器内置通道</small></span>
+            <input type="checkbox" id="swCustomAi" /><i class="switch"></i>
+          </label>
+          <div class="cat-picks" id="aiPresetPicks" style="margin-bottom:8px">
+            <button type="button" class="cat-opt" data-ai-url="https://api.deepseek.com/v1" data-ai-model="deepseek-chat">DeepSeek官方</button>
+            <button type="button" class="cat-opt" data-ai-url="https://api.siliconflow.cn/v1" data-ai-model="deepseek-ai/DeepSeek-V3">硅基流动</button>
+            <button type="button" class="cat-opt" data-ai-url="https://openrouter.ai/api/v1" data-ai-model="deepseek/deepseek-chat">OpenRouter</button>
+          </div>
+          <input id="aiBaseUrlInput" type="text" placeholder="API Base URL（如 https://api.deepseek.com/v1）" style="margin-bottom:8px" />
+          <input id="aiApiKeyInput" type="password" placeholder="API Key（留空则保留已保存的密钥）" style="margin-bottom:8px" />
+          <input id="aiModelInput" type="text" placeholder="模型名称（如 deepseek-chat）" style="margin-bottom:10px" />
+          <div class="period-comfort-row" style="margin-bottom:8px">
+            <button class="btn-soft period-btn" id="btnTestAiCfg">⚡ 测试连通性</button>
+            <button class="btn-primary period-btn" id="btnSaveAiCfg">保存配置</button>
+          </div>
+          <button class="link-btn block" id="btnResetAiCfg" style="text-align:center">↺ 恢复服务器内置默认通道</button>
+        </div>
+      </div>
+
+      <!-- 🎬 内置高清视频播放器 -->
+      <div class="lightbox video-modal" id="videoModal" hidden>
+        <button class="lb-close" id="btnCloseVideo" aria-label="关闭"><svg class="ic"><use href="#i-close"/></svg></button>
+        <div class="vid-stage">
+          <video id="lyVideoPlayer" controls playsinline preload="metadata"></video>
+          <div class="vid-meta">
+            <b id="vidModalTitle">视频回放</b>
+            <div class="vid-rates" id="vidRates">
+              <button type="button" class="vid-rate" data-rate="0.75">0.75x</button>
+              <button type="button" class="vid-rate active" data-rate="1">1.0x</button>
+              <button type="button" class="vid-rate" data-rate="1.25">1.25x</button>
+              <button type="button" class="vid-rate" data-rate="1.5">1.5x</button>
+              <button type="button" class="vid-rate" data-rate="2">2.0x</button>
+            </div>
+            <div class="lb-actions" style="margin-top:10px">
+              <button class="lb-btn" id="btnDownloadVideo">⬇ 保存视频到手机</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 📄 内置 Word / 文本阅读器 -->
+      <section class="wish-stage doc-stage" id="docStage" hidden>
+        <header class="doc-stage-bar">
+          <button class="wish-bar-btn" id="btnCloseDoc">← 返回</button>
+          <span class="doc-bar-title" id="docStageTitle">文档阅读</span>
+          <button class="wish-bar-btn accent" id="btnDownloadDoc">⬇ 下载</button>
+        </header>
+        <div class="doc-stage-scroll">
+          <article class="doc-paper" id="docStageBody"></article>
+        </div>
+      </section>
+
+      <!-- 照片全屏灯箱 -->
+      <div class="lightbox" id="lightbox" hidden>
+        <button class="lb-close" id="lbClose" aria-label="关闭"><svg class="ic"><use href="#i-close"/></svg></button>
+        <figure class="lb-fig">
+          <img id="lbImg" src="" alt="" />
+          <figcaption>
+            <b id="lbTitle"></b>
+            <span id="lbDate"></span>
+            <p class="lb-story" id="lbStory"></p>
+            <div class="lb-actions" id="lbActions">
+              <button class="lb-btn" id="btnLbDownload">⬇ 保存原图</button>
+              <button class="lb-btn" id="btnLbSticker">⭐ 存为表情</button>
+              <button class="lb-btn" id="btnLbEdit" hidden>✎ 修改文字</button>
+              <button class="lb-btn danger" id="btnLbDelete" hidden>🗑 删除</button>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js?v=50"></script>
+</body>
+</html>

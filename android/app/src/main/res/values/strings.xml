@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">LoveSpace</string>
+    <string name="title_activity_main">LoveSpace</string>
+    <string name="package_name">com.example.lovespace</string>
+    <string name="custom_url_scheme">com.example.lovespace</string>
+</resources>
